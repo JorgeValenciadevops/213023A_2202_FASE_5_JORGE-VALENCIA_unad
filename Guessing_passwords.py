@@ -8,7 +8,7 @@ class ObjetoJuego:
 
     def __init__(self, nombre):
         self.nombre = nombre
-
+    # herencia polimorfica, cada clase hija implementa su propia forma de mostrar información
     def mostrar_informacion(self):
         """Cada clase hija define su propia forma de mostrar información."""
         pass
